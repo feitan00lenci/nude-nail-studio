@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5F1EB">
+  <meta name="description" content="NUDE NAIL STUDIO — демонстрационный сайт маникюрной студии в Казани. Услуги, цены, галерея и предпросмотр записи.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="NUDE NAIL STUDIO — Красота в деталях">
+  <meta property="og:description" content="Маникюрная студия в Казани. Демонстрационный проект.">
+  <meta property="og:url" content="https://feitan00lenci.github.io/nude-nail-studio/">
+  <meta property="og:image" content="https://feitan00lenci.github.io/nude-nail-studio/assets/social.jpg">
+  <meta property="og:image:alt" content="Молочный маникюр на бордовом бархате">
+  <title>NUDE NAIL STUDIO — маникюрная студия в Казани</title>
+  <link rel="canonical" href="https://feitan00lenci.github.io/nude-nail-studio/">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/bodoni.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./config.js"></script>
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header frame" id="top">
+    <a class="wordmark" href="#top" aria-label="NUDE NAIL STUDIO, начало страницы"><span data-brand>NUDE</span><small data-brand-detail>NAIL STUDIO</small></a>
+    <button class="menu-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" aria-label="Открыть меню"><i></i><i></i></button>
+    <nav class="navigation" id="primary-nav" aria-label="Основная навигация">
+      <a href="#about">О студии</a><a href="#services">Услуги</a><a href="#gallery">Галерея</a><a href="#team">Мастера</a><a href="#contacts">Контакты</a>
+      <button class="button button-outline nav-mobile-book" type="button" data-book>Записаться</button>
+    </nav>
+    <button class="button button-outline header-book" type="button" data-book>Записаться</button>
+  </header>
+  <main id="main">
+    <section class="hero frame" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-location">Студия маникюра · <span data-city>Казань</span></p>
+        <h1 id="hero-title"><span data-brand>NUDE</span><small data-brand-detail>NAIL STUDIO</small></h1>
+        <p class="hero-tagline">Красота в деталях</p>
+        <p class="hero-description">Точные линии, деликатные оттенки и внимание к деталям. Маникюр, который хочется рассмотреть ближе.</p>
+        <button class="button button-primary hero-book" type="button" data-book>Записаться</button>
+      </div>
+      <figure class="hero-visual">
+        <div class="hero-image"><picture><source media="(max-width: 700px)" srcset="./assets/hero-small.webp"><img src="./assets/hero.webp" alt="Молочный миндалевидный маникюр на бордовом бархате" width="1450" height="1000" fetchpriority="high"></picture></div>
+        <figcaption class="eyebrow">Молочный маникюр</figcaption>
+      </figure>
+    </section>
+
+    <section class="section about container" id="about" aria-labelledby="about-title">
+      <div class="about-visual reveal"><img data-parallax src="./assets/studio.webp" alt="Визуализация интерьера с каменным столом и бордовым креслом" width="1000" height="667" loading="lazy"></div>
+      <div class="about-copy reveal">
+        <p class="eyebrow section-label">О студии</p>
+        <h2 id="about-title">Маникюр <em>в вашем ритме</em></h2>
+        <p>Нам близка простота, за которой стоит точная работа: чистая форма, аккуратная линия покрытия и цвет, который подходит вам.</p>
+        <p>Коллекция оттенков начинается с полупрозрачных нюдов и заканчивается насыщенными тёмными тонами. Можно прийти со своим референсом или выбрать покрытие вместе с мастером.</p>
+      </div>
+    </section>
+
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="container services-layout">
+        <div class="services-copy reveal">
+          <p class="eyebrow section-label">Прайс-лист</p>
+          <h2 id="services-title">Услуги <em>и цены</em></h2>
+          <p>Выберите услугу, чтобы открыть форму записи с нужным вариантом.</p>
+        </div>
+        <ul class="price-list reveal" id="price-list" aria-label="Стоимость услуг"></ul>
+      </div>
+    </section>
+
+    <section class="section gallery container" id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading reveal">
+        <div><p class="eyebrow section-label">Галерея</p><h2 id="gallery-title">Ближе к <em>деталям</em></h2></div>
+        <p class="gallery-note">Демонстрационные образы для выбора оттенка, формы и дизайна.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Фильтр работ"></div>
+      <p class="visually-hidden" id="gallery-status" role="status"></p>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </section>
+
+    <section class="section team" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="team-heading reveal">
+          <div><p class="eyebrow section-label">Команда</p><h2 id="team-title">Мастера <em data-brand>NUDE</em></h2></div>
+          <p>Вымышленные профили мастеров для демонстрации сайта.</p>
+        </div>
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </section>
+
+    <section class="section visit container" id="visit" aria-labelledby="visit-title">
+      <div class="reveal">
+        <p class="eyebrow section-label">Запись</p>
+        <h2 id="visit-title">Ваш следующий <em>визит</em></h2>
+        <button class="button button-primary" type="button" data-book>Записаться</button>
+      </div>
+      <ol class="visit-list reveal">
+        <li><div><h3>Выберите услугу</h3><p>Ориентируйтесь на прайс или начните с образа из галереи.</p></div></li>
+        <li><div><h3>Укажите мастера и дату</h3><p>Дата в форме отражает ваше пожелание.</p></div></li>
+        <li><div><h3>Посмотрите черновик</h3><p>Форма соберёт сообщение, которое можно проверить перед отправкой при подключении контакта.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="reveal"><p class="eyebrow section-label">FAQ</p><h2 id="faq-title">Частые <em>вопросы</em></h2></div>
+        <div class="faq-list reveal">
+          <details><summary>Можно ли прийти со своим дизайном?</summary><p>Да, сохраните референс на телефоне. Мастер сможет предложить подходящие оттенки и обсудить стоимость дизайна.</p></details>
+          <details><summary>Что означает цена «от»?</summary><p>Это минимальная стоимость услуги. Итог зависит от длины ногтей, состояния предыдущего покрытия и сложности дизайна.</p></details>
+          <details><summary>Можно ли выбрать конкретного мастера?</summary><p>Да, выберите мастера по имени в форме записи или оставьте вариант «Любой мастер».</p></details>
+          <details><summary>Подтверждается ли запись через сайт?</summary><p>Демонстрационная форма показывает черновик. Для реальной записи нужно подключить контакт студии и согласовать время с администратором.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer-main">
+        <div><p class="eyebrow section-label">Контакты</p><h2>До встречи <em>в <span data-brand>NUDE</span></em></h2></div>
+        <div class="footer-contact"><strong data-city>Казань</strong><span data-address></span><strong>Часы работы</strong><span data-hours></span><span class="footer-contact-status" data-contact-status></span><a data-telegram hidden rel="noopener noreferrer" target="_blank">Написать в Telegram</a></div>
+        <button class="button button-light" type="button" data-book>Записаться</button>
+      </div>
+      <div class="footer-base"><a class="wordmark" href="#top" aria-label="NUDE NAIL STUDIO, начало страницы"><span data-brand>NUDE</span><small data-brand-detail>NAIL STUDIO</small></a><span>Демонстрационный сайт для портфолио</span><a href="#top">Наверх</a></div>
+    </div>
+  </footer>
+
+  <div class="mobile-dock" aria-label="Быстрая запись"><button class="button button-primary" type="button" data-book>Записаться</button></div>
+
+  <dialog class="booking" id="booking" aria-labelledby="booking-title">
+    <div class="booking-panel">
+      <button type="button" class="icon-button close" data-close aria-label="Закрыть форму"></button>
+      <p class="eyebrow section-label" id="booking-mode">Демонстрационная запись</p>
+      <h2 id="booking-title">Запись <em>на визит</em></h2>
+      <p class="dialog-description" id="booking-description">Заполните поля, чтобы увидеть черновик сообщения. Форма работает в пределах этой страницы.</p>
+      <form id="booking-form" aria-describedby="booking-description">
+        <label>Услуга<select name="service" required autofocus></select></label>
+        <label>Мастер<select name="master" required></select></label>
+        <label>Желаемая дата<input name="date" type="date" required></label>
+        <label>Ваше имя<input name="client" type="text" required maxlength="70" autocomplete="off" placeholder="Например, Анна"></label>
+        <button class="button button-primary" type="submit">Посмотреть сообщение</button>
+      </form>
+      <div class="booking-preview" id="booking-preview" hidden>
+        <h3 id="preview-title" tabindex="-1">Черновик сообщения</h3>
+        <p class="preview-text" id="preview-text"></p>
+        <p class="preview-note" id="preview-note">Сообщение доступно только здесь. Отправка и сохранение отключены в деморежиме.</p>
+        <a class="button button-primary" id="telegram-draft" target="_blank" rel="noopener noreferrer" hidden>Открыть черновик в Telegram</a>
+        <button class="button button-outline" id="edit-booking" type="button">Изменить данные</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Полноэкранный просмотр работы">
+    <button type="button" class="icon-button close" data-close aria-label="Закрыть просмотр" autofocus></button>
+    <button class="icon-button lightbox-prev" type="button" aria-label="Предыдущая работа">‹</button>
+    <figure><img id="lightbox-img" alt=""><figcaption id="lightbox-caption" aria-live="polite"></figcaption></figure>
+    <button class="icon-button lightbox-next" type="button" aria-label="Следующая работа">›</button>
+  </dialog>
+</body>
+</html>
+
